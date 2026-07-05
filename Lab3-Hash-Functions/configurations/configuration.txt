@@ -1,0 +1,12 @@
+Fonctions étudiées :
+
+- SHA256
+- SHA512
+
+Mécanismes :
+
+- Digest
+- Signature numérique
+- Vérification
+- HMAC
+- Contrôle d'intégrité

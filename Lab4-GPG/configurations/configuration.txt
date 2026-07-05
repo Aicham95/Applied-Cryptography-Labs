@@ -1,0 +1,12 @@
+Outil utilisé :
+
+GNU Privacy Guard (GPG)
+
+Fonctionnalités :
+
+- Gestion des clés
+- Export / Import de clés
+- Chiffrement
+- Déchiffrement
+- Signature numérique
+- Vérification

@@ -1,0 +1,13 @@
+Algorithmes étudiés :
+
+RSA 2048 bits
+ECC prime256v1
+
+Fonctionnalités :
+
+- Génération de clés
+- Exportation de clés publiques
+- Chiffrement
+- Déchiffrement
+- Signature numérique
+- Vérification

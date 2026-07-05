@@ -1,0 +1,16 @@
+Algorithmes étudiés :
+
+- DES
+- Triple DES (3DES)
+- AES-128
+- AES-192
+- AES-256
+
+Mode utilisé :
+
+CBC (Cipher Block Chaining)
+
+Méthodes de génération de clés :
+
+- Clé aléatoire
+- Clé dérivée d'un mot de passe (PBKDF2)
