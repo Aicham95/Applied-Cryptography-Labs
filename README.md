@@ -1,93 +1,116 @@
-🔐 Cryptographie appliquée avec OpenSSL et GPG
-📌 Présentation
+# 🔐 Applied Cryptography Labs with OpenSSL & GPG
 
-Ce dépôt regroupe une série de laboratoires réalisés dans le cadre du module Cryptographie du Master 2 Réseaux, Sécurité et Systèmes Distribués (RSSD).
+## 📖 À propos
 
-L'objectif est de mettre en pratique les principaux mécanismes cryptographiques utilisés pour assurer :
+Ce dépôt regroupe une série de laboratoires réalisés dans le cadre du module de **Cryptographie** en **Master 2 Réseaux, Sécurité et Systèmes Distribués (RSSD)**.
 
-la confidentialité ;
-l'intégrité ;
-l'authentification ;
-la non-répudiation.
+L'objectif est de mettre en pratique les principaux mécanismes de sécurité utilisés dans les systèmes d'information modernes à travers **OpenSSL** et **GNU Privacy Guard (GPG)**.
 
-Les travaux pratiques couvrent aussi bien la cryptographie symétrique que la cryptographie asymétrique, les fonctions de hachage et la gestion des clés avec GPG.
+Les laboratoires couvrent les concepts fondamentaux de la cryptographie :
 
-🎯 Objectifs pédagogiques
+- Cryptographie symétrique
+- Cryptographie asymétrique
+- Fonctions de hachage
+- Signature numérique
+- HMAC
+- Gestion des clés
+- Chiffrement et déchiffrement de données
 
-À travers ces laboratoires, plusieurs mécanismes fondamentaux de la cryptographie moderne ont été étudiés :
+---
 
-Cryptographie symétrique
-Cryptographie asymétrique
-Fonctions de hachage
-Signature numérique
-HMAC
-Gestion des certificats
-Gestion des clés GPG
-🛠 Technologies utilisées
-OpenSSL
-GPG
-Ubuntu Linux
-Bash
-Terminal Linux
-📂 Contenu du dépôt
-Laboratoire	Description
-🔑 Lab 1	Cryptographie symétrique (DES, 3DES, AES)
-🔐 Lab 2	Cryptographie asymétrique (RSA et ECC)
-🧮 Lab 3	Fonctions de hachage, HMAC et signatures numériques
-📧 Lab 4	Gestion des clés et chiffrement avec GPG
-🔑 Laboratoire 1 — Cryptographie symétrique
-Objectifs
-Génération de clés aléatoires
-Génération de clés dérivées (KDF)
-Chiffrement DES
-Chiffrement Triple DES
-Chiffrement AES
-Déchiffrement des fichiers
-🔐 Laboratoire 2 — Cryptographie asymétrique
-Objectifs
-Génération d'une paire de clés RSA
-Génération d'une paire de clés ECC
-Exportation des clés publiques
-Chiffrement RSA
-Déchiffrement RSA
-Signature numérique
-Vérification de signature
-🧮 Laboratoire 3 — Fonctions de hachage
-Objectifs
-Calcul de digest
-Vérification de l'intégrité
-Génération de HMAC
-Vérification de HMAC
-Signature numérique
-Vérification des signatures
-📧 Laboratoire 4 — Cryptographie avec GPG
-Objectifs
-Génération de paires de clés
-Exportation des clés
-Importation des clés
-Chiffrement de messages
-Déchiffrement
-Signature
-Vérification
-🎓 Compétences acquises
+# 🛠 Technologies utilisées
 
-À l'issue de ces laboratoires, les compétences suivantes ont été développées :
+- OpenSSL
+- GPG (GNU Privacy Guard)
+- Ubuntu Linux
+- Bash
+- Terminal Linux
 
-Utilisation avancée d'OpenSSL
-Utilisation de GPG
-Cryptographie symétrique
-Cryptographie asymétrique
-Gestion des clés cryptographiques
-Algorithmes AES, DES et Triple DES
-RSA
-Courbes elliptiques (ECC)
-Fonctions de hachage
-HMAC
-Signature numérique
-Vérification d'intégrité
-Sécurisation des données sous Linux
-👤 Auteur
+---
 
-Aichatou Diallo Sy
+# 📚 Laboratoires réalisés
+
+| Laboratoire | Description |
+|-------------|-------------|
+| 🔑 **Lab 1** | Implémentation de la cryptographie symétrique (DES, 3DES, AES) |
+| 🔐 **Lab 2** | Implémentation de la cryptographie asymétrique (RSA et courbes elliptiques) |
+| 🧮 **Lab 3** | Fonctions de hachage, signatures numériques et HMAC |
+| 📧 **Lab 4** | Cryptographie asymétrique avec GPG |
+
+---
+
+# 📂 Organisation du dépôt
+
+| Dossier | Contenu |
+|----------|----------|
+| **Lab1-Symmetric-Cryptography/** | Chiffrement symétrique |
+| **Lab2-Asymmetric-Cryptography/** | RSA et ECC |
+| **Lab3-Hash-Functions/** | Hachage et signatures |
+| **Lab4-GPG/** | Gestion des clés GPG |
+
+Chaque laboratoire contient :
+
+- 📄 les commandes utilisées ;
+- ⚙️ les configurations réalisées ;
+- 📘 une documentation technique ;
+
+---
+
+# 🎯 Compétences mises en œuvre
+
+À travers ces laboratoires, les compétences suivantes ont été développées :
+
+### Cryptographie symétrique
+
+- Génération de clés
+- DES
+- Triple DES
+- AES
+- PBKDF2
+
+### Cryptographie asymétrique
+
+- RSA
+- Courbes elliptiques (ECC)
+- Génération de paires de clés
+- Échange de clés publiques
+- Chiffrement / Déchiffrement
+- Signature numérique
+
+### Intégrité des données
+
+- SHA-256
+- SHA-512
+- Digest
+- Vérification d'intégrité
+- HMAC
+
+### Gestion des clés
+
+- GPG
+- Export / Import de clés
+- Chiffrement de messages
+- Déchiffrement
+- Signature de fichiers
+
+---
+
+# 📷 Aperçu
+
+Les captures d'écran des différentes manipulations sont disponibles dans chaque laboratoire.
+
+---
+
+# 🎓 Contexte académique
+
+Ce projet a été réalisé dans le cadre des travaux pratiques du module **Cryptographie** en **Master 2 Réseaux, Sécurité et Systèmes Distribués (RSSD)**.
+
+---
+
+# 👩‍💻 Auteur
+
+**Aicha Sy**
 
 Master 2 Réseaux, Sécurité et Systèmes Distribués (RSSD)
+
+---
